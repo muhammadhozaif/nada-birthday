@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nada's Birthday Celebration
+
+An interactive, confetti-filled birthday celebration web application built with **Next.js**, **React**, **Tailwind CSS**, and **Motion**.
+
+**Live Demo:** [nada-birthday-rho.vercel.app](https://nada-birthday-rho.vercel.app)
+
+---
+
+## Features
+
+- **Teaser Gate** — Opening entry screen that unlocks the full celebration dashboard.
+- **Birthday Video Reel** — Dedicated video player featuring a custom animated celebration tribute (`/Birthday-Video.mp4`).
+- **Interactive Virtual Cake** — Cake with 3 lit candles that can be extinguished by blowing into your microphone (via Web Audio API) or tapping the candles, with a relight option.
+- **Secret Wish Reveal Modal** — Unlocks a sealed birthday message once the candles are blown out.
+- **Audio Jukebox** — Built-in playlist player for birthday songs and personal voice memos.
+- **Friend Wishes Wall** — Gallery of cards with photos, full birthday notes, and optional voice messages from friends.
+- **Centralized Configuration** — All recipient details, cake settings, jukebox playlist, and friend wishes are managed in [`config/celebration.config.ts`](config/celebration.config.ts).
+
+---
+
+## Tech Stack
+
+- **Framework:** [Next.js 16](https://nextjs.org/) (App Router) & [React 19](https://react.dev/)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS v4
+- **Animations & Effects:** Motion (`motion`) & `canvas-confetti`
+- **Icons:** Phosphor Icons (`@phosphor-icons/react`)
+
+---
+
+## Project Structure
+
+```text
+nada-birthday/
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── components/
+│   ├── AudioJukebox.tsx
+│   ├── BirthdayVideoPlayer.tsx
+│   ├── CelebrationContext.tsx
+│   ├── CelebrationHeader.tsx
+│   ├── FriendWishesWall.tsx
+│   ├── SecretWishModal.tsx
+│   ├── TeaserGate.tsx
+│   └── VirtualCake.tsx
+├── config/
+│   └── celebration.config.ts
+└── public/
+```
+
+---
 
 ## Getting Started
 
-First, run the development server:
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/muhammadhozaif/nada-birthday.git
+   cd nada-birthday
+   ```
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Available Scripts
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `npm run dev` — Start the Next.js development server
+- `npm run build` — Build the production bundle
+- `npm start` — Run the production server
+- `npm run lint` — Run ESLint
